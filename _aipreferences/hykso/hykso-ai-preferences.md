@@ -1,0 +1,60 @@
+---
+claim_count: 1
+description: ''
+doc:
+  agent_actions:
+    stance: prohibited
+    text: Use any manual or automatic device, process or other means to access the FightCamp Service for an any unauthorized purpose or to monitor or copy any of the material
+  agent_onboarding:
+    stance: unstated
+    text: null
+  agent_purchases:
+    stance: unstated
+    text: null
+  ai_use:
+    stance: unstated
+    text: null
+  signals:
+    ai_txt_url: null
+    aipref_header: false
+    content_signals: false
+    llms_txt_url: null
+    x-probed: https://joinfightcamp.com
+  train_ai:
+    stance: unstated
+    text: null
+  train_genai:
+    stance: unstated
+    text: null
+layer: ai_preferences
+layer_version: 0.1.0
+layout: ai-preferences
+method: harvested
+model: claude-haiku-5-5
+name: Hykso
+provenance_date: '2026-11-09'
+provider_name: Hykso
+provider_slug: hykso
+slug: hykso-ai-preferences
+source_date: '2026-11-09'
+source_filename: hykso-ai-preferences.yml
+source_heading: AI Preferences
+source_page: https://joinfightcamp.com/legal-terms/
+source_url: ''
+source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\nai_preferences: 0.1.0\nprovider: Hykso\naid: hykso\nurl: https://joinfightcamp.com/legal-terms/\nsource_date: '2026-11-09'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-09'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\ntrain_ai:\n  stance: unstated\n  text: null\ntrain_genai:\n  stance: unstated\n  text: null\nai_use:\n  stance: unstated\n  text: null\nagent_onboarding:\n  stance: unstated\n  text: null\nagent_actions:\n  stance: prohibited\n  text: Use any manual or automatic device, process or other means to access the FightCamp Service for an any unauthorized\n    purpose or to monitor or copy any of the material\nagent_purchases:\n  stance: unstated\n  text: null\nsignals:\n  aipref_header: false\n  content_signals: false\n  ai_txt_url:\
+  \ null\n  llms_txt_url: null\n  x-probed: https://joinfightcamp.com\n"
+source_yaml_url: https://artifacts.apis.io/hykso/ai-preferences/hykso-ai-preferences.yml
+stated_fields:
+- agent_actions
+summary_line: 1 quoted statement, read from Hykso's own page on 2026-11-09.
+synthetic: false
+tags:
+- Company
+- Fitness
+- Connected Fitness
+- Wearables
+- Boxing
+- IoT
+- Consumer Hardware
+- Health
+---

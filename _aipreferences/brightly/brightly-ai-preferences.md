@@ -1,0 +1,58 @@
+---
+claim_count: 1
+description: ''
+doc:
+  agent_actions:
+    stance: prohibited
+    text: You will not access the Service through automated or non-human means, whether through a bot, script or otherwise
+  agent_onboarding:
+    stance: unstated
+    text: null
+  agent_purchases:
+    stance: unstated
+    text: null
+  ai_use:
+    stance: unstated
+    text: null
+  signals:
+    ai_txt_url: null
+    aipref_header: false
+    content_signals: false
+    llms_txt_url: https://brighterly.com/llms.txt
+    x-probed: https://brighterly.com
+  train_ai:
+    stance: unstated
+    text: null
+  train_genai:
+    stance: unstated
+    text: null
+layer: ai_preferences
+layer_version: 0.1.0
+layout: ai-preferences
+method: harvested
+model: claude-haiku-5-5
+name: Brightly
+provenance_date: '2026-11-09'
+provider_name: Brightly
+provider_slug: brightly
+slug: brightly-ai-preferences
+source_date: '2026-11-09'
+source_filename: brightly-ai-preferences.yml
+source_heading: AI Preferences
+source_page: https://brighterly.com/terms-of-service/
+source_url: ''
+source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\nai_preferences: 0.1.0\nprovider: Brightly\naid: brightly\nurl: https://brighterly.com/terms-of-service/\nsource_date: '2026-11-09'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-09'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\ntrain_ai:\n  stance: unstated\n  text: null\ntrain_genai:\n  stance: unstated\n  text: null\nai_use:\n  stance: unstated\n  text: null\nagent_onboarding:\n  stance: unstated\n  text: null\nagent_actions:\n  stance: prohibited\n  text: You will not access the Service through automated or non-human means, whether through a bot, script or otherwise\nagent_purchases:\n  stance: unstated\n  text: null\nsignals:\n  aipref_header: false\n  content_signals: false\n  ai_txt_url: null\n  llms_txt_url: https://brighterly.com/llms.txt\n\
+  \  x-probed: https://brighterly.com\n"
+source_yaml_url: https://artifacts.apis.io/brightly/ai-preferences/brightly-ai-preferences.yml
+stated_fields:
+- agent_actions
+summary_line: 1 quoted statement, read from Brightly's own page on 2026-11-09.
+synthetic: false
+tags:
+- Education
+- K-12
+- Tutoring
+- Math
+- Reading
+- Online
+---

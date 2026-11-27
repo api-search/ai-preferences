@@ -1,0 +1,62 @@
+---
+api_specs:
+- filename: 0200project-com-blockchain-api-openapi.yml
+  format: yaml
+  label: 0200project Blockchain API
+  slug: 0200project-com-blockchain-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0200project-com/openapi/0200project-com-blockchain-api-openapi.yml
+claim_count: 1
+description: ''
+doc:
+  agent_actions:
+    stance: unstated
+    text: null
+  agent_onboarding:
+    stance: unstated
+    text: null
+  agent_purchases:
+    stance: allowed
+    text: The payment challenge is embedded in the tool response; a capable client pays and retries on its own.
+  ai_use:
+    stance: unstated
+    text: null
+  signals:
+    ai_txt_url: null
+    aipref_header: false
+    content_signals: false
+    llms_txt_url: https://0200project.com/llms.txt
+    x-probed: https://0200project.com
+  train_ai:
+    stance: unstated
+    text: null
+  train_genai:
+    stance: unstated
+    text: null
+layer: ai_preferences
+layer_version: 0.1.0
+layout: ai-preferences
+method: harvested
+model: claude-haiku-5-5
+name: 0200project
+provenance_date: '2026-11-09'
+provider_name: 0200project
+provider_slug: 0200project-com
+slug: 0200project-com-ai-preferences
+source_date: '2026-11-09'
+source_filename: 0200project-com-ai-preferences.yml
+source_heading: AI Preferences
+source_page: https://0200project.com/terms/
+source_url: ''
+source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\nai_preferences: 0.1.0\nprovider: 0200project\naid: 0200project-com\nurl: https://0200project.com/terms/\nsource_date: '2026-11-09'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-09'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\ntrain_ai:\n  stance: unstated\n  text: null\ntrain_genai:\n  stance: unstated\n  text: null\nai_use:\n  stance: unstated\n  text: null\nagent_onboarding:\n  stance: unstated\n  text: null\nagent_actions:\n  stance: unstated\n  text: null\nagent_purchases:\n  stance: allowed\n  text: The payment challenge is embedded in the tool response; a capable client pays and retries on its own.\nsignals:\n  aipref_header: false\n  content_signals: false\n  ai_txt_url: null\n  llms_txt_url: https://0200project.com/llms.txt\n\
+  \  x-probed: https://0200project.com\n"
+source_yaml_url: https://artifacts.apis.io/0200project-com/ai-preferences/0200project-com-ai-preferences.yml
+stated_fields:
+- agent_purchases
+summary_line: 1 quoted statement, read from 0200project's own page on 2026-11-09.
+synthetic: false
+tags:
+- AI Agents
+- Transaction decoder
+- Finance tools
+---

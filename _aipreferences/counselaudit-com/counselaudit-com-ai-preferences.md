@@ -50,10 +50,10 @@ summary_line: 1 quoted statement, read from CounselAudit's own page on 2026-11-0
 synthetic: false
 tags:
 - Company
-- Legal Technology
+- Legal Tech
 - Legal Billing
 - Invoice Review
-- Legal Spend Management
+- E-Billing
 - Outside Counsel Guidelines
 - Artificial Intelligence
 - MCP
