@@ -129,7 +129,7 @@ summary_line: 1 quoted statement, read from Inngest's own page on 2026-11-09.
 synthetic: false
 tags:
 - AI Agents
-- AgentKit
+- Agent Kit
 - Background Jobs
 - Connect
 - Cron Jobs

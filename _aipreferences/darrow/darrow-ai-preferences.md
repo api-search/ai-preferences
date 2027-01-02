@@ -53,7 +53,7 @@ synthetic: false
 tags:
 - Company
 - Legal
-- Legal Intelligence
+- Legal-Intelligence
 - Litigation
 - Artificial Intelligence
 - Compliance

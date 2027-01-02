@@ -59,7 +59,7 @@ synthetic: false
 tags:
 - Company
 - Prediction Markets
-- TradingTools
+- Trading Tools
 - Analytics
 - News
 ---

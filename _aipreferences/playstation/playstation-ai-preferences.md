@@ -53,5 +53,5 @@ tags:
 - Gaming
 - Entertainment
 - Console
-- DigitalMarketplace
+- Digital Marketplace
 ---

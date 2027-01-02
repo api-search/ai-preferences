@@ -569,8 +569,8 @@ tags:
 - Deposits
 - Credit Union
 - Salesforce
-- eVault
-- eNote
+- E Vault
+- E Note
 - Webhook
 - MCP
 ---

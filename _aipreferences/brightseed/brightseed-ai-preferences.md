@@ -57,6 +57,6 @@ tags:
 - Ingredients
 - Drug Discovery
 - Agrifood
-- content-api
+- Content API
 - WordPress
 ---

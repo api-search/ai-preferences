@@ -1,5 +1,11 @@
 ---
 api_specs:
+- filename: gatherhq-com-openapi.json
+  format: json
+  label: Gather Agent Ratings API
+  slug: gather-agent-ratings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gatherhq-com/openapi/gatherhq-com-openapi.json
 - filename: gatherhq-com-agents-api-openapi.yml
   format: yaml
   label: Gather Agents API
@@ -72,7 +78,10 @@ doc:
   signals:
     ai_txt_url: null
     aipref_header: false
-    content_signals: false
+    content_signals: true
+    content_signals_checked: '2026-12-06'
+    content_signals_source: https://www.gatherhq.com/robots.txt
+    content_signals_text: 'Content-Signal: search=yes, ai-input=yes, ai-train=yes'
     llms_txt_url: https://www.gatherhq.com/llms.txt
     x-probed: https://www.gatherhq.com
   train_ai:
@@ -97,7 +106,7 @@ source_heading: AI Preferences
 source_page: https://www.gatherhq.com/terms-of-service
 source_url: ''
 source_yaml: "# Read from the provider's own page by engine/business/harvest-business.py. Every `text` is quoted verbatim from `url` (or the row's `source`); `unstated` means the page did not say.\nai_preferences: 0.1.0\nprovider: Gather\naid: gatherhq-com\nurl: https://www.gatherhq.com/terms-of-service\nsource_date: '2026-11-09'\nx-apis-io-derivation:\n  synthetic: false\n  method: harvested\n  read: '2026-11-09'\n  tool: engine/business/harvest-business.py\n  model: claude-haiku-5-5\ntrain_ai:\n  stance: allowed\n  text: Gather is free to use Usage Data for any lawful purpose, including to develop and improve the Services,\n    including any AI Technologies.\ntrain_genai:\n  stance: unstated\n  text: null\nai_use:\n  stance: unstated\n  text: null\nagent_onboarding:\n  stance: unstated\n  text: null\nagent_actions:\n  stance: prohibited\n  text: any page, data, or portion of or relating to the Services or Content (through use of manual or automated\n    means)\nagent_purchases:\n  stance:\
-  \ unstated\n  text: null\nsignals:\n  aipref_header: false\n  content_signals: false\n  ai_txt_url: null\n  llms_txt_url: https://www.gatherhq.com/llms.txt\n  x-probed: https://www.gatherhq.com\n"
+  \ unstated\n  text: null\nsignals:\n  aipref_header: false\n  content_signals: true\n  content_signals_text: 'Content-Signal: search=yes, ai-input=yes, ai-train=yes'\n  content_signals_source: https://www.gatherhq.com/robots.txt\n  content_signals_checked: '2026-12-06'\n  ai_txt_url: null\n  llms_txt_url: https://www.gatherhq.com/llms.txt\n  x-probed: https://www.gatherhq.com\n"
 source_yaml_url: https://artifacts.apis.io/gatherhq-com/ai-preferences/gatherhq-com-ai-preferences.yml
 stated_fields:
 - train_ai

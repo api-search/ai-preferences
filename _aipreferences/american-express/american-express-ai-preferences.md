@@ -62,4 +62,9 @@ tags:
 - Rewards
 - United States
 - Fortune 100
+- Banking
+- Canada
+- Schedule II Bank
+- Foreign Bank Subsidiary
+- Consumer-Driven Banking
 ---

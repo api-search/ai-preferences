@@ -109,5 +109,5 @@ tags:
 - Recommendations
 - Charts
 - Public APIs
-- AudioScrobbler
+- Audio Scrobbler
 ---

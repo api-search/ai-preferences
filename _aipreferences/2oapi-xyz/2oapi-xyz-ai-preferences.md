@@ -61,7 +61,7 @@ synthetic: false
 tags:
 - Artificial Intelligence
 - Verification
-- Human-in-the-Loop
+- Human-in-the-loop
 - Trust
 - Agents
 ---

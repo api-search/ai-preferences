@@ -58,7 +58,7 @@ tags:
 - Mobile App
 - Advertising
 - Consumer Packaged Goods
-- ConsumerRewards
+- Consumer Rewards
 - Retail
 - Fintech
 ---

@@ -59,4 +59,5 @@ synthetic: false
 tags:
 - Social Media
 - Image Generation
+- No Sign Up
 ---

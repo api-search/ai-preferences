@@ -49,7 +49,7 @@ summary_line: 1 quoted statement, read from Assindo's own page on 2026-11-09.
 synthetic: false
 tags:
 - Artificial Intelligence
-- PhoneAssistant
+- Phone Assistant
 - Communications
 - Software-as-a-Service
 - Voice

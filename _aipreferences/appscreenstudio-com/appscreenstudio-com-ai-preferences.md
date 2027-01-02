@@ -51,8 +51,8 @@ stated_fields:
 summary_line: 3 quoted statements, read from AppScreenStudio's own page on 2026-11-09.
 synthetic: false
 tags:
-- AppScreenStudio
-- ScreenshotGenerator
+- App Screen Studio
+- Screenshot Generator
 - Mobile Development
 - AI Integration
 ---

@@ -87,5 +87,5 @@ tags:
 - MCP
 - Agent-Native
 - OpenAPI
-- Llms.txt
+- llms.txt
 ---

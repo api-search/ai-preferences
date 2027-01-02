@@ -94,7 +94,7 @@ method: harvested
 model: claude-haiku-5-5
 name: insumermodel-com
 provenance_date: '2026-11-09'
-provider_name: insumermodel-com
+provider_name: InsumerAPI
 provider_slug: insumermodel-com
 slug: insumermodel-com-ai-preferences
 source_date: '2026-11-09'
@@ -117,4 +117,5 @@ tags:
 - Condition-Based Access
 - Cryptocurrency
 - Developer Tools
+- x402
 ---

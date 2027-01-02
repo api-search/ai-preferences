@@ -57,7 +57,7 @@ summary_line: 1 quoted statement, read from Haystack Analytics's own page on 202
 synthetic: false
 tags:
 - Company
-- DeliveryOps
+- Delivery Ops
 - Product Management
 - Engineering
 - Analytics

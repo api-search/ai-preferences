@@ -50,8 +50,8 @@ summary_line: 1 quoted statement, read from Campusexplorer's own page on 2026-11
 synthetic: false
 tags:
 - Education
-- CollegeSearch
+- College Search
 - E-Learning
-- HigherEd
-- StudentResources
+- Higher ED
+- Student Resources
 ---

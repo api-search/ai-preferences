@@ -50,9 +50,11 @@ stated_fields:
 summary_line: 2 quoted statements, read from Cardboard's own page on 2026-11-09.
 synthetic: false
 tags:
-- Video Editing
 - AI Generation
-- BrowserApp
-- Mac App
+- AI Agents
+- Browser App
 - Generative AI
+- MCP
+- Mac App
+- Video Editing
 ---

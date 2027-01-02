@@ -57,6 +57,6 @@ tags:
 - Partner Integration
 - Data Feed
 - Storable
-- SiteLink
+- Site Link
 - storEDGE
 ---

@@ -5,19 +5,19 @@ api_specs:
   label: iHeartRadio Catalog API
   slug: iheartradio-catalog-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/iheart-radio/openapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/iheart-radio/refs/heads/main/openapi.yml
 - filename: openapi.yml
   format: yaml
   label: iHeartRadio Live Stations API
   slug: iheartradio-live-stations-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/iheart-radio/openapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/iheart-radio/refs/heads/main/openapi.yml
 - filename: openapi.yml
   format: yaml
   label: iHeartRadio Podcasts API
   slug: iheartradio-podcasts-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/iheart-radio/openapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/iheart-radio/refs/heads/main/openapi.yml
 claim_count: 3
 description: ''
 doc:

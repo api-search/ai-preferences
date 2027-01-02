@@ -50,7 +50,7 @@ summary_line: 1 quoted statement, read from Athletesperformance's own page on 20
 synthetic: false
 tags:
 - Company
-- HumanPerformance
+- Human Performance
 - Coaching
 - Wellness
 - Sports

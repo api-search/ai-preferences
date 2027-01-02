@@ -55,7 +55,7 @@ stated_fields:
 summary_line: 1 quoted statement, read from YubHub's own page on 2026-11-10.
 synthetic: false
 tags:
-- JobFeed
+- Job Feed
 - Recruiting
 - United Kingdom
 - Data Enrichment

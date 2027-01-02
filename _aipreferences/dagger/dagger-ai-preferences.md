@@ -58,7 +58,7 @@ summary_line: 2 quoted statements, read from Dagger's own page on 2026-11-09.
 synthetic: false
 tags:
 - Build Automation
-- BuildKit
+- Build Kit
 - CI/CD
 - Containers
 - DAG

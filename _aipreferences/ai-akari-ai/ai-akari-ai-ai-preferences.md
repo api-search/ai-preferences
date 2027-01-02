@@ -81,7 +81,7 @@ synthetic: false
 tags:
 - Artificial Intelligence
 - Music
-- DigitalTown
+- Digital Town
 - Community
 - Japanese
 ---

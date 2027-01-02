@@ -79,5 +79,5 @@ tags:
 - Booking
 - Accommodation
 - Software-as-a-Service
-- NoCommission
+- no commission
 ---

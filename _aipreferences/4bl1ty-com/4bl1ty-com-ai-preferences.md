@@ -52,7 +52,7 @@ synthetic: false
 tags:
 - Marketplace
 - Artificial Intelligence
-- Human-in-the-Loop
+- Human-in-the-loop
 - Task Automation
 - France
 ---

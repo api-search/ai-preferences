@@ -51,7 +51,7 @@ synthetic: false
 tags:
 - Company
 - Finance
-- AssetBased
+- Asset Based
 - Lending
 - Platform
 ---

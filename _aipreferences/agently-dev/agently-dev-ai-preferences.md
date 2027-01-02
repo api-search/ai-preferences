@@ -53,5 +53,5 @@ tags:
 - Automation
 - Productivity
 - Software-as-a-Service
-- Chief of Staff
+- Chief-of-Staff
 ---

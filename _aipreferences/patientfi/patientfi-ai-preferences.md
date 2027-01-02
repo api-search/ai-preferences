@@ -49,7 +49,7 @@ stated_fields:
 summary_line: 1 quoted statement, read from PatientFi's own page on 2026-11-10.
 synthetic: false
 tags:
-- healthcare-financing
+- Healthcare Financing
 - Patient Financing
 - Consumer Lending
 - Point of Sale Financing
@@ -60,7 +60,7 @@ tags:
 - Aesthetics
 - Plastic Surgery
 - Med Spa
-- cosmetic-dental
+- Cosmetic Dental
 - Fertility
 - Audiology
 - Practice Management

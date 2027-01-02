@@ -157,7 +157,7 @@ tags:
 - Recruiting
 - PropTech
 - Tenant Screening
-- healthcare-screening
+- Healthcare Screening
 - Data API
 - MCP Server
 - Agent-Native

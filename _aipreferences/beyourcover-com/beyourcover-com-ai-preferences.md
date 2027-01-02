@@ -102,7 +102,7 @@ synthetic: false
 tags:
 - Company
 - Artificial Intelligence
-- BookCover
+- Book Cover
 - Design
 - Publishing
 ---

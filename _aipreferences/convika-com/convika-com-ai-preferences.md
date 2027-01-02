@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: convika-com-openapi-generated.yml
+  format: yaml
+  label: Convika API
+  slug: convika-com-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/convika-com/openapi/_ae-authored/convika-com-openapi-generated.yml
 claim_count: 1
 description: ''
 doc:

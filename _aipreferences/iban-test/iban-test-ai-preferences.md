@@ -1,11 +1,11 @@
 ---
 api_specs:
-- filename: iban-test-openapi-generated.yml
+- filename: iban-test-openapi.yml
   format: yaml
-  label: ToadTec API
-  slug: iban-test-api
+  label: IBAN Validation API
+  slug: iban-validation-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/iban-test/openapi/_ae-authored/iban-test-openapi-generated.yml
+  url: https://artifacts.apis.io/iban-test/openapi/iban-test-openapi.yml
 claim_count: 1
 description: ''
 doc:
@@ -40,7 +40,7 @@ method: harvested
 model: claude-haiku-5-5
 name: ToadTec
 provenance_date: '2026-11-09'
-provider_name: ToadTec
+provider_name: IBAN-Test
 provider_slug: iban-test
 slug: iban-test-ai-preferences
 source_date: '2026-11-09'
@@ -60,4 +60,5 @@ tags:
 - Finance
 - Payments
 - Validation
+- IBAN
 ---

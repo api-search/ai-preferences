@@ -50,7 +50,7 @@ summary_line: 1 quoted statement, read from Instapaper's own page on 2026-11-09.
 synthetic: false
 tags:
 - Company
-- Read-it-later
+- Read-it-Later
 - Productivity
 - Web Service
 - Bookmarking

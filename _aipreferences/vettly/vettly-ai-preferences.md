@@ -69,9 +69,9 @@ tags:
 - Security
 - Text Analysis
 - Image Moderation
-- video-moderation
+- Video Moderation
 - UGC
 - Compliance
-- agent-guardrails
+- Agent Guardrails
 - MCP
 ---

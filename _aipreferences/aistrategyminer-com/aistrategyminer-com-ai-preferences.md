@@ -53,6 +53,6 @@ tags:
 - Trading
 - Artificial Intelligence
 - Automation
-- MetaTrader
+- Meta Trader
 - Strategy
 ---

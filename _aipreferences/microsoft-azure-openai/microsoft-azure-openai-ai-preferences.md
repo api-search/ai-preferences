@@ -5,7 +5,7 @@ api_specs:
   label: Azure OpenAI Inference REST API
   slug: inference-api
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/azure-openai/asyncapi/azure-openai-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/azure-openai/refs/heads/main/asyncapi/azure-openai-asyncapi.yml
 - filename: microsoft-azure-openai-batch-api-openapi.yml
   format: yaml
   label: 'Azure OpenAI Service Batch: API'

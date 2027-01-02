@@ -55,5 +55,5 @@ tags:
 - Verification
 - Compliance
 - Data
-- CompanyProof
+- Company Proof
 ---

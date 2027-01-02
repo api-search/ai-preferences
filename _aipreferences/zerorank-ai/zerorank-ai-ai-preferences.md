@@ -56,7 +56,7 @@ summary_line: 1 quoted statement, read from ZeroRank's own page on 2026-11-10.
 synthetic: false
 tags:
 - Artificial Intelligence
-- SearchVisibility
+- Search Visibility
 - Analytics
 - Platform
 - Company

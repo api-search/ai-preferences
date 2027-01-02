@@ -48,7 +48,7 @@ stated_fields:
 summary_line: 1 quoted statement, read from MedZero's own page on 2026-11-10.
 synthetic: false
 tags:
-- healthcare-financing
+- Healthcare Financing
 - Employee Benefits
 - Financial Wellness
 - Spending Account

@@ -54,7 +54,7 @@ tags:
 - Cryptocurrency
 - Blockchain
 - Zero Knowledge
-- zkApps
+- ZK Apps
 - GraphQL
 - Web3
 ---

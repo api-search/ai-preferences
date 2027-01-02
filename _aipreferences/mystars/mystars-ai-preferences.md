@@ -74,13 +74,13 @@ summary_line: 1 quoted statement, read from MyStars FaaS's own page on 2026-11-1
 synthetic: false
 tags:
 - Telegram
-- telegram-stars
-- telegram-premium
+- Telegram Stars
+- Telegram Premium
 - Payments
 - Cryptocurrency
 - TON
 - Fulfilment
 - Blockchain
 - Digital Goods
-- reseller-api
+- Reseller API
 ---

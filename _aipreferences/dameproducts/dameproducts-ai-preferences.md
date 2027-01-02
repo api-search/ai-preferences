@@ -49,7 +49,7 @@ summary_line: 1 quoted statement, read from Dameproducts's own page on 2026-11-0
 synthetic: false
 tags:
 - Company
-- SexTech
+- Sex Tech
 - Consumer Goods
 - E-Commerce
 - Wellness

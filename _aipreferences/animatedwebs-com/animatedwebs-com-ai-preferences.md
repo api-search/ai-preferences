@@ -51,8 +51,8 @@ stated_fields:
 summary_line: 3 quoted statements, read from AnimatedWebs's own page on 2026-11-09.
 synthetic: false
 tags:
-- AnimatedWebs
-- WebTemplates
+- Animated Webs
+- Web Templates
 - Animation
 - Artificial Intelligence
 - ThreeJS

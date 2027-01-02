@@ -51,8 +51,8 @@ summary_line: 2 quoted statements, read from Buyandship's own page on 2026-11-09
 synthetic: false
 tags:
 - Company
-- ParcelForwarding
-- GlobalShopping
+- Parcel Forwarding
+- Global Shopping
 - Hong Kong
 - E-Commerce
 ---

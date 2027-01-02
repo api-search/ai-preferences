@@ -55,5 +55,5 @@ tags:
 - Investing
 - Artificial Intelligence
 - Options
-- US-Stocks
+- US Stocks
 ---

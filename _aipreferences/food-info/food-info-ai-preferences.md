@@ -65,7 +65,7 @@ synthetic: false
 tags:
 - Nutrition
 - Food
-- food-composition
+- Food Composition
 - Nutrients
 - Data
 - Open Data

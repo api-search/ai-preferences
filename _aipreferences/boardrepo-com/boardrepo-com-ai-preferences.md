@@ -60,7 +60,7 @@ summary_line: 4 quoted statements, read from BoardRepo's own page on 2026-11-09.
 synthetic: false
 tags:
 - Hardware
-- KiCad
+- KI Cad
 - Collaboration
 - Open Source
 - Design

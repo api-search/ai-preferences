@@ -49,7 +49,7 @@ stated_fields:
 summary_line: 1 quoted statement, read from BabyQuip's own page on 2026-11-09.
 synthetic: false
 tags:
-- BabyGear
+- Baby Gear
 - Rentals
 - Marketplace
 - Travel

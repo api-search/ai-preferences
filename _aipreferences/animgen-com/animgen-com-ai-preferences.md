@@ -197,7 +197,7 @@ synthetic: false
 tags:
 - Artificial Intelligence
 - Animation
-- GameDev
+- Game Dev
 - Sprite
 - Software-as-a-Service
 ---

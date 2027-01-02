@@ -186,18 +186,6 @@ api_specs:
   slug: jp-morgan-chase-entity-validation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jp-morgan-chase/openapi/jp-morgan-chase-entity-validation-api-openapi.yml
-- filename: jp-morgan-chase-health-api-openapi.yml
-  format: yaml
-  label: JPMorgan Chase Health API
-  slug: jp-morgan-chase-health-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jp-morgan-chase/openapi/jp-morgan-chase-health-api-openapi.yml
-- filename: jp-morgan-chase-health-check-api-openapi.yml
-  format: yaml
-  label: JPMorgan Chase Health Check API
-  slug: jp-morgan-chase-health-check-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jp-morgan-chase/openapi/jp-morgan-chase-health-check-api-openapi.yml
 - filename: jp-morgan-chase-merchant-api-openapi.yml
   format: yaml
   label: JPMorgan Chase Merchant API
@@ -288,12 +276,6 @@ api_specs:
   slug: jp-morgan-chase-payment-returns-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jp-morgan-chase/openapi/jp-morgan-chase-payment-returns-api-openapi.yml
-- filename: jp-morgan-chase-payments-api-openapi.yml
-  format: yaml
-  label: JPMorgan Chase Payments API
-  slug: jp-morgan-chase-payments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jp-morgan-chase/openapi/jp-morgan-chase-payments-api-openapi.yml
 - filename: jp-morgan-chase-payouts-api-openapi.yml
   format: yaml
   label: JPMorgan Chase Payouts API
@@ -390,6 +372,24 @@ api_specs:
   slug: jp-morgan-chase-banking-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jp-morgan-chase/openapi/jp-morgan-chase-banking-api-openapi.yml
+- filename: jp-morgan-chase-health-api-openapi.yml
+  format: yaml
+  label: JPMorgan Chase Health API
+  slug: jp-morgan-chase-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jp-morgan-chase/openapi/jp-morgan-chase-health-api-openapi.yml
+- filename: jp-morgan-chase-health-check-api-openapi.yml
+  format: yaml
+  label: JPMorgan Chase Health Check API
+  slug: jp-morgan-chase-health-check-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jp-morgan-chase/openapi/jp-morgan-chase-health-check-api-openapi.yml
+- filename: jp-morgan-chase-payments-api-openapi.yml
+  format: yaml
+  label: JPMorgan Chase Payments API
+  slug: jp-morgan-chase-payments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jp-morgan-chase/openapi/jp-morgan-chase-payments-api-openapi.yml
 claim_count: 1
 description: ''
 doc:

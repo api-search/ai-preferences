@@ -53,6 +53,6 @@ tags:
 - Smart Home
 - Smart Entry
 - Smart Home Appliance
-- CloudPlay
+- Cloud Play
 - Home Automation
 ---

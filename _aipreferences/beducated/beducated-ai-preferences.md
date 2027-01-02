@@ -52,5 +52,5 @@ tags:
 - Sexual Health
 - E-Learning
 - Courses
-- AdultEducation
+- Adult Education
 ---

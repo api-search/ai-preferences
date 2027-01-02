@@ -137,14 +137,14 @@ synthetic: false
 tags:
 - digital notarization
 - Timestamping
-- proof-of-existence
+- Proof of Existence
 - Content Authenticity
 - Provenance
 - Copyright
 - IP protection
 - Blockchain
 - Bitcoin
-- OpenTimestamps
+- Open Timestamps
 - Security
 - Documents
 - E-Signature

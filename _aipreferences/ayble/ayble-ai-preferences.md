@@ -59,7 +59,7 @@ tags:
 - Health
 - Telehealth
 - Digestive Health
-- VirtualClinic
+- Virtual Clinic
 - Employer Benefits
 - Healthcare
 ---

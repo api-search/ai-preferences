@@ -72,5 +72,5 @@ tags:
 - Price Comparison
 - Brazil
 - Salvador
-- LauroDeFreitas
+- Lauro DE Freitas
 ---

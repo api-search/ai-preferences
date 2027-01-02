@@ -82,7 +82,7 @@ method: harvested
 model: claude-haiku-5-5
 name: snapwonders-com
 provenance_date: '2026-11-10'
-provider_name: snapwonders-com
+provider_name: snapWONDERS
 provider_slug: snapwonders-com
 slug: snapwonders-com-ai-preferences
 source_date: '2026-11-10'

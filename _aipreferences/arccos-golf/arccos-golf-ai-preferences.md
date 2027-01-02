@@ -84,7 +84,7 @@ tags:
 - Sports Technology
 - Wearables
 - IoT
-- shot-tracking
+- Shot Tracking
 - Sports Analytics
 - Performance Analytics
 - Geospatial

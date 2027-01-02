@@ -60,5 +60,5 @@ tags:
 - Marketing
 - Competitive Intelligence
 - Software-as-a-Service
-- BrandMov
+- Brand Mov
 ---

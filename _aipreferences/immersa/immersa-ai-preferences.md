@@ -58,7 +58,7 @@ synthetic: false
 tags:
 - Company
 - Artificial Intelligence
-- DataGateway
+- Data Gateway
 - Platform
 - Security
 ---

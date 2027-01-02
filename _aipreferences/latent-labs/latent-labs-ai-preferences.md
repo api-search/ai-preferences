@@ -62,6 +62,6 @@ tags:
 - Biotechnology
 - Pharmaceuticals
 - Life Sciences
-- AlphaFold
+- Alpha Fold
 - Computational Biology
 ---

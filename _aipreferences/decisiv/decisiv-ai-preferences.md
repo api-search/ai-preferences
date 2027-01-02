@@ -465,12 +465,12 @@ summary_line: 1 quoted statement, read from Decisiv's own page on 2026-11-09.
 synthetic: false
 tags:
 - Company
-- commercial-vehicle
+- Commercial Vehicle
 - Fleet Management
-- service-relationship-management
+- Service Relationship Management
 - Telematics
 - Asset Management
-- maintenance-and-repair
+- Maintenance and Repair
 - Heavy Duty Trucking
 - Transportation
 - Dealer Management

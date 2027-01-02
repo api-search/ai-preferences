@@ -50,5 +50,5 @@ summary_line: 1 quoted statement, read from Grid's own page on 2026-11-09.
 synthetic: false
 tags:
 - Cash Advance
-- PayBoost
+- Pay Boost
 ---

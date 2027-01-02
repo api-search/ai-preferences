@@ -53,9 +53,13 @@ tags:
 - Aerospace
 - Space
 - Satellite
-- CubeSat
-- SmallSat
+- Cube Sat
+- Small Sat
 - Nanosatellites
 - Ground Station
 - Space Hardware
+- Satellite Manufacturing
+- ESPA-class
+- Geo
+- GEO
 ---

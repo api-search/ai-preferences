@@ -70,7 +70,7 @@ synthetic: false
 tags:
 - Company
 - Hospitality
-- TravelTech
+- Travel Tech
 - Software-as-a-Service
 - Revenue Management
 ---

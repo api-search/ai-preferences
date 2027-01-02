@@ -53,7 +53,7 @@ tags:
 - ASO
 - Artificial Intelligence
 - iOS
-- KeywordTracking
+- Keyword Tracking
 - App Store Optimization
 - MCP
 ---

@@ -271,7 +271,7 @@ tags:
 - Behavioral Health
 - Telehealth
 - Digital Health
-- pediatric-care
+- Pediatric Care
 - Clinical Operations
 - Medicaid
 - Health Insurance

@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: jpx-openapi-generated.yml
+  format: yaml
+  label: Japan Exchange Group API
+  slug: jpx-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jpx/openapi/_ae-authored/jpx-openapi-generated.yml
 claim_count: 4
 description: ''
 doc:
@@ -33,7 +40,7 @@ method: harvested
 model: claude-haiku-5-5
 name: JPX (Japan Exchange Group)
 provenance_date: '2026-11-09'
-provider_name: JPX (Japan Exchange Group)
+provider_name: Japan Exchange Group
 provider_slug: jpx
 slug: jpx-ai-preferences
 source_date: '2026-11-09'

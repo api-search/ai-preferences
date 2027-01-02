@@ -55,7 +55,7 @@ tags:
 - Blockchain
 - Zero Knowledge
 - Cryptography
-- zkApps
+- ZK Apps
 - Developer Tools
 - SDK
 ---

@@ -87,14 +87,14 @@ summary_line: 1 quoted statement, read from Nowsta's own page on 2026-11-10.
 synthetic: false
 tags:
 - Workforce Management
-- staff-scheduling
-- shift-scheduling
+- Staff Scheduling
+- Shift Scheduling
 - Time and Attendance
 - Hourly Workforce
-- GigWork
-- event-staffing
+- Gig Work
+- Event Staffing
 - Hospitality
-- staffing-agency
+- Staffing Agency
 - Vendor Management
 - Payroll
 - Human Resources

@@ -134,15 +134,15 @@ summary_line: 1 quoted statement, read from ButterflyMX's own page on 2026-11-09
 synthetic: false
 tags:
 - Access Control
-- physical-access
-- smart-intercom
+- Physical Access
+- Smart Intercom
 - PropTech
 - Property Management
 - Multifamily
 - Building Automation
 - Visitor Management
 - IoT
-- smart-locks
+- Smart Locks
 - OAuth
 - Webhook
 - Authentication

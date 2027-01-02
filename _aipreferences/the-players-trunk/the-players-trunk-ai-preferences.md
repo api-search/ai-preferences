@@ -53,5 +53,5 @@ tags:
 - E-Commerce
 - Sports
 - Apparel
-- WeeklyDrops
+- Weekly Drops
 ---

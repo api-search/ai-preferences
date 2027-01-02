@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: whatfontis-openapi-generated.yml
+  format: yaml
+  label: WhatFontIS API
+  slug: whatfontis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/whatfontis/openapi/_ae-authored/whatfontis-openapi-generated.yml
 claim_count: 4
 description: ''
 doc:

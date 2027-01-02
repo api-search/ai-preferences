@@ -52,6 +52,6 @@ tags:
 - Scheduling
 - Software-as-a-Service
 - Appointment
-- BusinessTools
+- Business Tools
 - Company
 ---

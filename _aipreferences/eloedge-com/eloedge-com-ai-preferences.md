@@ -40,7 +40,7 @@ method: harvested
 model: claude-haiku-5-5
 name: eloedge-com
 provenance_date: '2026-11-09'
-provider_name: eloedge-com
+provider_name: EloEdge
 provider_slug: eloedge-com
 slug: eloedge-com-ai-preferences
 source_date: '2026-11-09'

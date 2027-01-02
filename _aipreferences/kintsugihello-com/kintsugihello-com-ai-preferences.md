@@ -52,6 +52,6 @@ tags:
 - Company
 - Health Tech
 - Mental Health
-- VoiceBiomarkers
+- Voice Biomarkers
 - Artificial Intelligence
 ---

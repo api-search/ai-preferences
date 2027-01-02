@@ -1,4 +1,71 @@
 ---
+api_specs:
+- filename: zoomin-announcements-api-openapi.yml
+  format: yaml
+  label: Zoomin Announcements API
+  slug: zoomin-announcements-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoomin/openapi/zoomin-announcements-api-openapi.yml
+- filename: zoomin-audit-api-openapi.yml
+  format: yaml
+  label: Zoomin Audit API
+  slug: zoomin-audit-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoomin/openapi/zoomin-audit-api-openapi.yml
+- filename: zoomin-bundle-api-openapi.yml
+  format: yaml
+  label: Zoomin Bundle API
+  slug: zoomin-bundle-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoomin/openapi/zoomin-bundle-api-openapi.yml
+- filename: zoomin-bundle-list-api-openapi.yml
+  format: yaml
+  label: Zoomin Bundle List API
+  slug: zoomin-bundle-list-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoomin/openapi/zoomin-bundle-list-api-openapi.yml
+- filename: zoomin-categories-api-openapi.yml
+  format: yaml
+  label: Zoomin Categories API
+  slug: zoomin-categories-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoomin/openapi/zoomin-categories-api-openapi.yml
+- filename: zoomin-content-role-group-api-openapi.yml
+  format: yaml
+  label: Zoomin Content Role Group API
+  slug: zoomin-content-role-group-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoomin/openapi/zoomin-content-role-group-api-openapi.yml
+- filename: zoomin-ratings-comments-votes-api-openapi.yml
+  format: yaml
+  label: Zoomin Ratings, comments, votes API
+  slug: zoomin-ratings-comments-votes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoomin/openapi/zoomin-ratings-comments-votes-api-openapi.yml
+- filename: zoomin-search-api-openapi.yml
+  format: yaml
+  label: Zoomin Search API
+  slug: zoomin-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoomin/openapi/zoomin-search-api-openapi.yml
+- filename: zoomin-system-api-openapi.yml
+  format: yaml
+  label: Zoomin System API
+  slug: zoomin-system-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoomin/openapi/zoomin-system-api-openapi.yml
+- filename: zoomin-taxonomy-api-openapi.yml
+  format: yaml
+  label: Zoomin Taxonomy API
+  slug: zoomin-taxonomy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoomin/openapi/zoomin-taxonomy-api-openapi.yml
+- filename: zoomin-users-api-openapi.yml
+  format: yaml
+  label: Zoomin Users API
+  slug: zoomin-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoomin/openapi/zoomin-users-api-openapi.yml
 claim_count: 1
 description: ''
 doc:

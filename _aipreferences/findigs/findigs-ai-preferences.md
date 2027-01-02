@@ -68,10 +68,10 @@ stated_fields:
 summary_line: 1 quoted statement, read from Findigs's own page on 2026-11-09.
 synthetic: false
 tags:
-- rental-screening
+- Rental Screening
 - Tenant Screening
 - Resident Screening
-- rental-application
+- Rental Application
 - Underwriting
 - Decisioning
 - Identity Verification

@@ -51,6 +51,6 @@ synthetic: false
 tags:
 - Company
 - Pricing
-- SupplierComparison
+- Supplier Comparison
 - Data Processing
 ---

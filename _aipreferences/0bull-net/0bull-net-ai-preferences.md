@@ -58,7 +58,7 @@ stated_fields:
 summary_line: 3 quoted statements, read from 0bull's own page on 2026-11-09.
 synthetic: false
 tags:
-- iPhone
+- I Phone
 - Rentals
 - Social Media
 - Automation

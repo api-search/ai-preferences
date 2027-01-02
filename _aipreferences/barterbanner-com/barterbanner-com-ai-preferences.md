@@ -50,6 +50,6 @@ synthetic: false
 tags:
 - Networks
 - Publishing
-- ContentExchange
+- Content Exchange
 - Multi-language
 ---

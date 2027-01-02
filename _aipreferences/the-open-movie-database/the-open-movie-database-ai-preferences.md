@@ -1,17 +1,35 @@
 ---
 api_specs:
-- filename: the-open-movie-database-movies-api-openapi.yml
-  format: yaml
-  label: The Open Movie Database Movies API
-  slug: the-open-movie-database-movies-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/the-open-movie-database/openapi/the-open-movie-database-movies-api-openapi.yml
 - filename: the-open-movie-database-search-api-openapi.yml
   format: yaml
   label: The Open Movie Database Search API
   slug: the-open-movie-database-search-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/the-open-movie-database/openapi/the-open-movie-database-search-api-openapi.yml
+- filename: the-open-movie-database-search-parameter-api-openapi.yml
+  format: yaml
+  label: The Open Movie Database Search Parameter API
+  slug: the-open-movie-database-search-parameter-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/the-open-movie-database/openapi/the-open-movie-database-search-parameter-api-openapi.yml
+- filename: the-open-movie-database-title-parameter-api-openapi.yml
+  format: yaml
+  label: The Open Movie Database Title Parameter API
+  slug: the-open-movie-database-title-parameter-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/the-open-movie-database/openapi/the-open-movie-database-title-parameter-api-openapi.yml
+- filename: the-open-movie-database-id-parameter-api-openapi.yml
+  format: yaml
+  label: The Open Movie Database ID Parameter API
+  slug: the-open-movie-database-id-parameter-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/the-open-movie-database/openapi/the-open-movie-database-id-parameter-api-openapi.yml
+- filename: the-open-movie-database-movies-api-openapi.yml
+  format: yaml
+  label: The Open Movie Database Movies API
+  slug: the-open-movie-database-movies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/the-open-movie-database/openapi/the-open-movie-database-movies-api-openapi.yml
 claim_count: 1
 description: ''
 doc:
@@ -69,4 +87,7 @@ tags:
 - Metadata
 - Video
 - Public APIs
+- Ratings
+- Posters
+- Open Data
 ---

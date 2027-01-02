@@ -53,6 +53,6 @@ tags:
 - Airlines
 - Travel
 - Europe
-- LowCost
+- Low Cost
 - Aviation
 ---

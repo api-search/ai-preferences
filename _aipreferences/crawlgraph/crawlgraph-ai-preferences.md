@@ -80,11 +80,11 @@ summary_line: 1 quoted statement, read from CrawlGraph's own page on 2026-11-09.
 synthetic: false
 tags:
 - SEO
-- backlink-intelligence
+- Backlink Intelligence
 - MarTech
 - Competitive Intelligence
 - Web Data
-- Common-Crawl
+- Common Crawl
 - Link Building
 - Developer Tools
 - MCP

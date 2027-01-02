@@ -78,6 +78,6 @@ synthetic: false
 tags:
 - Travel
 - Data
-- TravelFacts
+- Travel Facts
 - Open Data
 ---

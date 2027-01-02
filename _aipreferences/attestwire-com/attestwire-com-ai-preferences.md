@@ -104,7 +104,7 @@ summary_line: 1 quoted statement, read from Attestwire's own page on 2026-11-09.
 synthetic: false
 tags:
 - Attestwire
-- e-invoice
+- E-invoice
 - Validation
 - XRechnung
 - Peppol

@@ -1,11 +1,17 @@
 ---
 api_specs:
-- filename: citestamp-com-openapi-generated.yml
+- filename: citestamp-com-openapi.yml
   format: yaml
-  label: CiteStamp API
+  label: CiteStamp Ask API
   slug: citestamp-com-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/citestamp-com/openapi/_ae-authored/citestamp-com-openapi-generated.yml
+  url: https://artifacts.apis.io/citestamp-com/openapi/citestamp-com-openapi.yml
+- filename: citestamp-com-openapi.yml
+  format: yaml
+  label: CiteStamp reference-check API
+  slug: citestamp-com-check
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citestamp-com/openapi/citestamp-com-openapi.yml
 claim_count: 1
 description: ''
 doc:
@@ -61,4 +67,8 @@ tags:
 - Bibliography Checking
 - AI Integration
 - Publishers
+- Research Integrity
+- DOI
+- Open Data
+- MCP
 ---

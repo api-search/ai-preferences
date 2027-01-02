@@ -50,7 +50,7 @@ stated_fields:
 summary_line: 2 quoted statements, read from CardVolume's own page on 2026-11-09.
 synthetic: false
 tags:
-- CardVolume
+- Card Volume
 - Trading Cards
 - Collectibles
 - Market Data

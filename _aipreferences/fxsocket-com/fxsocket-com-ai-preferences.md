@@ -1,11 +1,11 @@
 ---
 api_specs:
-- filename: fxsocket-com-openapi-generated.yml
+- filename: fxsocket-com-platform-api-openapi.yml
   format: yaml
-  label: FxSocket API
-  slug: fxsocket-com-api
+  label: FxSocket Platform API
+  slug: fxsocket-com-platform-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/fxsocket-com/openapi/_ae-authored/fxsocket-com-openapi-generated.yml
+  url: https://artifacts.apis.io/fxsocket-com/openapi/fxsocket-com-platform-api-openapi.yml
 claim_count: 1
 description: ''
 doc:
@@ -59,4 +59,7 @@ tags:
 - Fintech
 - Trading
 - Cloud
+- Meta Trader
+- C Trader
+- MCP
 ---

@@ -55,6 +55,5 @@ tags:
 - Distribution
 - Promotion
 - Independent Artists
-- Metalmedia Group
 - Company
 ---

@@ -60,7 +60,7 @@ tags:
 - Car Rental
 - AI Automation
 - WhatsApp
-- voice-calls
+- Voice Calls
 - Booking Engine
 - Conversational AI
 - Omnichannel

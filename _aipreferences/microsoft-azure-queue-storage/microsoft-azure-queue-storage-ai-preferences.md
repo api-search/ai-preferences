@@ -12,6 +12,12 @@ api_specs:
   slug: microsoft-azure-queue-storage-messages-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-queue-storage/openapi/microsoft-azure-queue-storage-messages-api-openapi.yml
+- filename: microsoft-azure-queue-storage-queues-api-openapi.yml
+  format: yaml
+  label: Azure Queue Storage Queues API
+  slug: microsoft-azure-queue-storage-queues-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-queue-storage/openapi/microsoft-azure-queue-storage-queues-api-openapi.yml
 claim_count: 2
 description: ''
 doc:

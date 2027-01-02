@@ -100,7 +100,7 @@ tags:
 - Sales Engagement
 - Marketing Automation
 - CRM Integration
-- eGifts
+- E Gifts
 - Swag and Merchandise
 - Fulfillment
 - Employee Recognition
@@ -108,4 +108,9 @@ tags:
 - SCIM Provisioning
 - Webhook
 - A2A
+- Gifting
+- B2B
+- Sales Enablement
+- Artificial Intelligence
+- Personalization
 ---

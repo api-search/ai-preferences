@@ -51,7 +51,7 @@ synthetic: false
 tags:
 - Virtual Receptionist
 - Live Chat
-- 24-7-support
+- 24 7 Support
 - Small Business
 - Call Answering
 ---

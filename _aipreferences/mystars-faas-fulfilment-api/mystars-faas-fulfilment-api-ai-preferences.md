@@ -75,8 +75,8 @@ summary_line: 1 quoted statement, read from MyStars FaaS — Fulfilment API's ow
 synthetic: false
 tags:
 - Telegram
-- telegram-stars
-- telegram-premium
+- Telegram Stars
+- Telegram Premium
 - Payments
 - Cryptocurrency
 - TON
@@ -85,6 +85,6 @@ tags:
 - Fintech
 - Fulfilment
 - Digital Goods
-- Non-Custodial
+- Non-custodial
 - NoKYC
 ---

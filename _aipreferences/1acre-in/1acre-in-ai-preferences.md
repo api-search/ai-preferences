@@ -50,8 +50,8 @@ summary_line: 1 quoted statement, read from 1acre's own page on 2026-11-09.
 synthetic: false
 tags:
 - Real Estate
-- LandMarketplace
-- DataLayers
+- Land Marketplace
+- Data Layers
 - India
 - Developer Tools
 ---

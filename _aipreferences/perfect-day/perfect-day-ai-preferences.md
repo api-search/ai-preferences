@@ -57,6 +57,6 @@ tags:
 - Sustainability
 - Biotechnology
 - Consumer Packaged Goods
-- content-api
+- Content API
 - WordPress
 ---

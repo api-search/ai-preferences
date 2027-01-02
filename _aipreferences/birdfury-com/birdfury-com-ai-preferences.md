@@ -61,6 +61,6 @@ tags:
 - Cryptocurrency
 - Token Due Diligence
 - Mission Board
-- Non-Custodial
+- Non-custodial
 - Manual Payments
 ---

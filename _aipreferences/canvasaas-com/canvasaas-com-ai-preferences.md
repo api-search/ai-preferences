@@ -53,7 +53,7 @@ synthetic: false
 tags:
 - Artificial Intelligence
 - Strategic Planning
-- BusinessTools
+- Business Tools
 - Presentation Decks
 - Canvas
 ---

@@ -56,7 +56,7 @@ stated_fields:
 summary_line: 1 quoted statement, read from A-Alpha Bio's own page on 2026-11-09.
 synthetic: false
 tags:
-- protein-interactions
+- Protein Interactions
 - Biotechnology
 - Drug Discovery
 - Antibody Engineering

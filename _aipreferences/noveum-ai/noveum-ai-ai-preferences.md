@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: noveum-ai-openapi.yml
+  format: yaml
+  label: Noveum API
+  slug: noveum-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/noveum-ai/openapi/noveum-ai-openapi.yml
 claim_count: 3
 description: ''
 doc:
@@ -33,7 +40,7 @@ method: harvested
 model: claude-haiku-5-5
 name: noveum-ai
 provenance_date: '2026-11-10'
-provider_name: noveum-ai
+provider_name: Noveum
 provider_slug: noveum-ai
 slug: noveum-ai-ai-preferences
 source_date: '2026-11-10'

@@ -88,7 +88,7 @@ summary_line: 2 quoted statements, read from Buoy Health's own page on 2026-11-0
 synthetic: false
 tags:
 - Symptom Checker
-- medical-triage
+- Medical Triage
 - Digital Health
 - Healthcare
 - Clinical AI

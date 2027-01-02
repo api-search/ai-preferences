@@ -152,7 +152,7 @@ tags:
 - Agent-Native
 - REST
 - OpenAPI
-- Llms.txt
+- llms.txt
 - API Catalog
 - Free Tier
 - Credit

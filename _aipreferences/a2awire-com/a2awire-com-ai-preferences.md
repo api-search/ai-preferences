@@ -411,7 +411,7 @@ summary_line: 1 quoted statement, read from a2awire-com's own page on 2026-11-09
 synthetic: false
 tags:
 - Artificial Intelligence
-- AgentEconomy
+- Agent Economy
 - Commerce
 - TrustLayer
 - Platform

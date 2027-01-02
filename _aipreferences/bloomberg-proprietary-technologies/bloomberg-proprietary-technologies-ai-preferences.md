@@ -1,11 +1,11 @@
 ---
 api_specs:
-- filename: openapi.json
-  format: json
+- filename: bloomberg-proprietary-technologies-openfigi-openapi.yml
+  format: yaml
   label: Bloomberg FIGI API
   slug: figi-api
   spec_type: OpenAPI
-  url: https://api.openfigi.com/schema/openapi.json
+  url: https://artifacts.apis.io/bloomberg-proprietary-technologies/openapi/bloomberg-proprietary-technologies-openfigi-openapi.yml
 claim_count: 1
 description: ''
 doc:

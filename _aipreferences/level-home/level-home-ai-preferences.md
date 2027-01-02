@@ -57,7 +57,7 @@ tags:
 - Matter
 - Threads
 - Bluetooth LE
-- apple-home-key
+- Apple Home Key
 - Consumer Hardware
 - Multifamily
 - PropTech

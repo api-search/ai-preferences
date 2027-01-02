@@ -137,7 +137,7 @@ synthetic: false
 tags:
 - Citations
 - Bibliography
-- WritingTool
+- Writing Tool
 - Academic
 - Productivity
 ---
